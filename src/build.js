@@ -28,34 +28,34 @@ const print = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title
 ${vars}
 html, body { width: 816px; height: 1056px; background: #fff; }
 body { font-family: "Segoe UI", Calibri, Arial, sans-serif; color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-.page { width: 816px; height: 1056px; padding: 28px 40px 26px; display: flex; flex-direction: column; overflow: hidden; }
+.page { width: 816px; height: 1056px; padding: 26px 36px 26px; display: flex; flex-direction: column; overflow: hidden; }
 .rule { width: 452px; height: 1.5px; background: var(--navy); margin: 0 auto; flex: none; }
-.eyebrow { text-align: center; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .34em; margin: 13px -.34em 0 0; color: #475369; }
-h1 { text-align: center; color: var(--box); margin-top: 9px; }
-h1 b { display: inline-block; background: var(--gold); font-size: 45px; line-height: 50px; font-weight: 700; letter-spacing: .045em; padding: 5px 27px 9px 29px; }
-h1 span { display: block; font-size: 34px; line-height: 40px; font-weight: 300; letter-spacing: .075em; margin: 3px -.075em 0 0; }
+.eyebrow { text-align: center; font-size: 12px; line-height: 16px; font-weight: 600; letter-spacing: .34em; margin: 11px -.34em 0 0; color: #475369; }
+h1 { text-align: center; color: var(--box); margin-top: 7px; }
+h1 b { display: inline-block; background: var(--gold); font-size: 41px; line-height: 46px; font-weight: 700; letter-spacing: .045em; padding: 4px 25px 8px 27px; }
+h1 span { display: block; font-size: 31px; line-height: 36px; font-weight: 300; letter-spacing: .075em; margin: 3px -.075em 0 0; }
 .goal { text-align: center; font-size: 16px; line-height: 22px; font-weight: 600; color: var(--navy); margin-top: 5px; }
-.phase { display: grid; grid-template-columns: 86px 1fr; margin-top: 9px; flex: none; }
-.goal + .phase { margin-top: 13px; }
-.tag { background: var(--gold); color: var(--box); display: flex; flex-direction: column; justify-content: center; text-align: center; font-size: 13.5px; line-height: 19px; font-weight: 700; letter-spacing: .15em; }
-.tag i { font-style: normal; margin-right: -.15em; }
-ol { list-style: none; background: var(--box); padding: 3px 14px 4px 14px; }
-li { display: grid; grid-template-columns: 26px 230px 1fr; column-gap: 0; align-items: center; padding: 6px 0 7px; }
+.phase { display: grid; grid-template-columns: 74px 1fr; margin-top: 8px; flex: none; }
+.goal + .phase { margin-top: 11px; }
+.tag { background: var(--gold); color: var(--box); display: flex; flex-direction: column; justify-content: center; text-align: center; font-size: 13.5px; line-height: 19px; font-weight: 700; letter-spacing: .1em; }
+.tag i { font-style: normal; margin-right: -.1em; }
+ol { list-style: none; background: var(--box); padding: 3px 8px 4px 14px; }
+li { display: grid; grid-template-columns: 32px 301px 1fr; column-gap: 0; align-items: center; padding: 6px 0 7px; }
 li + li { border-top: 1px solid var(--line); }
-li i { font-style: normal; font-size: 15px; line-height: 20px; font-weight: 700; color: var(--gold); }
-li b { font-size: 16px; line-height: 19.5px; font-weight: 700; color: #fff; padding-right: 8px; }
+li i { font-style: normal; font-size: 21.5px; line-height: 28px; font-weight: 700; color: var(--gold); }
+li b { font-size: 21.5px; line-height: 28px; font-weight: 700; letter-spacing: -.01em; color: #fff; }
 li span { font-size: 13.8px; line-height: 18px; color: var(--soft); text-wrap: balance; }
 li q { color: var(--gold-lt); }
 .notes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; flex: none; }
 .note { background: var(--tint); border-left: 4px solid var(--gold); padding: 8px 14px 10px; }
-.note b { display: block; font-size: 15px; line-height: 20px; color: var(--navy); }
-.note span { display: block; font-size: 13.3px; line-height: 17.6px; color: var(--text); margin-top: 1px; text-wrap: pretty; }
+.note b { display: block; font-size: 18px; line-height: 24px; color: var(--navy); }
+.note span { display: block; font-size: 13.3px; line-height: 17.6px; color: var(--text); margin-top: 1px; text-wrap: balance; }
 .note q { color: var(--gold-ink); font-weight: 600; }
 .why { margin-top: 12px; flex: none; }
 .why h2 { display: flex; align-items: center; gap: 12px; font-size: 11.5px; line-height: 15px; font-weight: 700; letter-spacing: .3em; color: var(--gold-ink); }
 .why h2::before, .why h2::after { content: ""; flex: 1; height: 1px; background: #CDD4DE; }
-.why div { display: grid; grid-template-columns: 1.02fr 1.06fr 1.2fr; column-gap: 20px; margin-top: 6px; }
-.why b { display: block; font-size: 14.5px; line-height: 18.5px; color: var(--navy); }
+.why div { display: grid; grid-template-columns: 246px 276px 1fr; column-gap: 16px; margin-top: 5px; }
+.why b { display: block; font-size: 16.5px; line-height: 22px; color: var(--navy); white-space: nowrap; }
 .why span { display: block; font-size: 12.8px; line-height: 17px; color: var(--text); margin-top: 1px; text-wrap: balance; }
 footer { margin-top: auto; flex: none; text-align: center; }
 footer .rule { width: 452px; }
@@ -66,7 +66,7 @@ footer span { display: block; font-size: 9px; line-height: 13px; letter-spacing:
 <p class="eyebrow">${esc(c.eyebrow)}</p>
 <h1><b>${esc(c.title[0])}</b><span>${esc(c.title[1])}</span></h1>
 <p class="goal">${esc(c.goal)}</p>
-${phases.map(p => `<section class="phase"><div class="tag">${p.label.map(x => `<i>${esc(x)}</i>`).join('')}</div><ol>${p.items.map(x => `<li><i>${x.n}</i><b>${esc(x.h)}</b><span>${say(x.d)}</span></li>`).join('')}</ol></section>`).join('\n')}
+${phases.map(p => `<section class="phase"><div class="tag">${p.label.map(x => `<i>${esc(x)}</i>`).join('')}</div><ol>${p.items.map(x => `<li><i>${x.n}</i><b>${esc(x.h)}</b><span>${say(x.d.replace(/\n/g, ' '))}</span></li>`).join('')}</ol></section>`).join('\n')}
 <section class="notes">${c.notes.map(([h, d]) => `<div class="note"><b>${esc(h)}</b><span>${say(d)}</span></div>`).join('')}</section>
 <section class="why"><h2>${esc(c.whyTitle)}</h2><div>${c.why.map(([h, d]) => `<p><b>${esc(h)}</b><span>${say(d)}</span></p>`).join('')}</div></section>
 <footer><div class="rule"></div><b>KODA</b><span>CROSSFIT IRON VIEW</span></footer>
@@ -93,7 +93,7 @@ const web = `<!doctype html>
 ${vars}
 html { -webkit-text-size-adjust: 100%; }
 body { background: #fff; color: var(--ink); font: 16px/1.45 "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-main { max-width: 640px; margin: 0 auto; padding: 26px 16px 34px; }
+main { max-width: 640px; margin: 0 auto; padding: 26px 12px 34px; }
 header { text-align: center; }
 .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .28em; margin-right: -.28em; color: #475369; }
 h1 { color: var(--box); margin-top: 10px; }
@@ -101,16 +101,18 @@ h1 b { display: inline-block; background: var(--gold); font-size: clamp(31px, 9.
 h1 span { display: block; font-size: clamp(25px, 7.7vw, 40px); line-height: 1.2; font-weight: 300; letter-spacing: .06em; margin: 5px -.06em 0 0; white-space: nowrap; }
 .goal { font-size: 17px; font-weight: 600; color: var(--navy); margin-top: 8px; text-wrap: balance; }
 section { margin-top: 18px; }
-.phase h2 { background: var(--gold); color: var(--box); font-size: 15px; line-height: 1.3; font-weight: 700; letter-spacing: .17em; padding: 9px 16px 10px; }
-ol { list-style: none; background: var(--box); padding: 4px 16px 6px; }
-li { display: grid; grid-template-columns: 32px 1fr; padding: 11px 0 12px; }
+.phase h2 { background: var(--gold); color: var(--box); font-size: 16px; line-height: 1.3; font-weight: 700; letter-spacing: .17em; padding: 9px 14px 10px; }
+/* --t: the step titles, as big as they can be with the longest one ("Tell them we want them here") still on one line */
+ol { --t: clamp(20px, calc((100vw - 52px) / 15), 28px); list-style: none; background: var(--box); padding: 4px 14px 6px; }
+li { display: grid; grid-template-columns: calc(var(--t) * 1.5) 1fr; padding: 13px 0 15px; }
 li + li { border-top: 1px solid var(--line); }
-li i { font-style: normal; font-size: 18px; line-height: 1.35; font-weight: 700; color: var(--gold); }
-li b { display: block; font-size: 18px; line-height: 1.35; color: #fff; }
-li span { display: block; margin-top: 1px; color: var(--soft); text-wrap: balance; }
+li i { font-style: normal; font-size: var(--t); line-height: 1.25; font-weight: 700; letter-spacing: -.012em; color: var(--gold); }
+li b { display: block; font-size: var(--t); line-height: 1.25; letter-spacing: -.012em; color: #fff; text-wrap: balance; }
+li b + span { margin-top: 3px; }
+li span { display: block; color: var(--soft); text-wrap: balance; }
 li q { color: var(--gold-lt); }
 .note { background: var(--tint); border-left: 4px solid var(--gold); padding: 12px 16px 14px; margin-top: 12px; }
-.note h2, .why h3 { font-size: 17px; line-height: 1.35; color: var(--navy); }
+.note h2, .why h3 { font-size: clamp(19px, calc((100vw - 26px) / 17.1), 22px); line-height: 1.3; color: var(--navy); }
 .note p, .why p { color: var(--text); margin-top: 1px; text-wrap: pretty; }
 .note q { color: var(--gold-ink); font-weight: 600; }
 .why h2 { font-size: 13px; font-weight: 700; letter-spacing: .26em; color: var(--gold-ink); text-align: center; margin-top: 26px; }
@@ -135,7 +137,7 @@ footer { margin-top: 26px; text-align: center; border-top: 1.5px solid var(--nav
 ${phases.map(p => `<section class="phase">
 <h2>${esc(p.label.join(' '))}</h2>
 <ol start="${p.start}">
-${p.items.map(x => `<li><i>${x.n}</i><div><b>${esc(x.h)}</b><span>${say(x.d)}</span></div></li>`).join('\n')}
+${p.items.map(x => `<li><i>${x.n}</i><div><b>${esc(x.h)}</b>${x.d.split('\n').map(t => `<span>${say(t)}</span>`).join('')}</div></li>`).join('\n')}
 </ol>
 </section>`).join('\n')}
 <section class="notes">
@@ -183,8 +185,8 @@ const icon = `<!doctype html><style>body { margin: 0; width: 180px; height: 180p
     const box = s => document.querySelector(s).getBoundingClientRect();
     const lines = (s, lh) => [...document.querySelectorAll(s)].map(e => Math.round(e.getBoundingClientRect().height / lh)).join('');
     return { room: Math.round(box('footer').top - box('.why').bottom), footer: Math.round(box('footer').bottom),
-      over: [...document.querySelectorAll('.page *')].filter(e => { const r = e.getBoundingClientRect(); return r.right > 782 || r.left < 39; }).length,
-      heads: lines('li b', 19.5), details: lines('li span', 18), notes: lines('.note span', 17.6), why: lines('.why span', 17) };
+      over: [...document.querySelectorAll('.page *')].filter(e => { const r = e.getBoundingClientRect(); return r.right > 786 || r.left < 35; }).length,
+      heads: lines('li b', 28), details: lines('li span', 18), notes: lines('.note span', 17.6), why: lines('.why span', 17) };
   });
   const pdf = Buffer.from(await pg.pdf({ width: '8.5in', height: '11in', printBackground: true, preferCSSPageSize: true }));
   fs.writeFileSync(path.join(ROOT, PDF), pdf);

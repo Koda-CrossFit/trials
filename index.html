@@ -21,7 +21,7 @@
 q { quotes: "\201C" "\201D"; }
 html { -webkit-text-size-adjust: 100%; }
 body { background: #fff; color: var(--ink); font: 16px/1.45 "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
-main { max-width: 640px; margin: 0 auto; padding: 26px 16px 34px; }
+main { max-width: 640px; margin: 0 auto; padding: 26px 12px 34px; }
 header { text-align: center; }
 .eyebrow { font-size: 12px; font-weight: 600; letter-spacing: .28em; margin-right: -.28em; color: #475369; }
 h1 { color: var(--box); margin-top: 10px; }
@@ -29,16 +29,18 @@ h1 b { display: inline-block; background: var(--gold); font-size: clamp(31px, 9.
 h1 span { display: block; font-size: clamp(25px, 7.7vw, 40px); line-height: 1.2; font-weight: 300; letter-spacing: .06em; margin: 5px -.06em 0 0; white-space: nowrap; }
 .goal { font-size: 17px; font-weight: 600; color: var(--navy); margin-top: 8px; text-wrap: balance; }
 section { margin-top: 18px; }
-.phase h2 { background: var(--gold); color: var(--box); font-size: 15px; line-height: 1.3; font-weight: 700; letter-spacing: .17em; padding: 9px 16px 10px; }
-ol { list-style: none; background: var(--box); padding: 4px 16px 6px; }
-li { display: grid; grid-template-columns: 32px 1fr; padding: 11px 0 12px; }
+.phase h2 { background: var(--gold); color: var(--box); font-size: 16px; line-height: 1.3; font-weight: 700; letter-spacing: .17em; padding: 9px 14px 10px; }
+/* --t: the step titles, as big as they can be with the longest one ("Tell them we want them here") still on one line */
+ol { --t: clamp(20px, calc((100vw - 52px) / 15), 28px); list-style: none; background: var(--box); padding: 4px 14px 6px; }
+li { display: grid; grid-template-columns: calc(var(--t) * 1.5) 1fr; padding: 13px 0 15px; }
 li + li { border-top: 1px solid var(--line); }
-li i { font-style: normal; font-size: 18px; line-height: 1.35; font-weight: 700; color: var(--gold); }
-li b { display: block; font-size: 18px; line-height: 1.35; color: #fff; }
-li span { display: block; margin-top: 1px; color: var(--soft); text-wrap: balance; }
+li i { font-style: normal; font-size: var(--t); line-height: 1.25; font-weight: 700; letter-spacing: -.012em; color: var(--gold); }
+li b { display: block; font-size: var(--t); line-height: 1.25; letter-spacing: -.012em; color: #fff; text-wrap: balance; }
+li b + span { margin-top: 3px; }
+li span { display: block; color: var(--soft); text-wrap: balance; }
 li q { color: var(--gold-lt); }
 .note { background: var(--tint); border-left: 4px solid var(--gold); padding: 12px 16px 14px; margin-top: 12px; }
-.note h2, .why h3 { font-size: 17px; line-height: 1.35; color: var(--navy); }
+.note h2, .why h3 { font-size: clamp(19px, calc((100vw - 26px) / 17.1), 22px); line-height: 1.3; color: var(--navy); }
 .note p, .why p { color: var(--text); margin-top: 1px; text-wrap: pretty; }
 .note q { color: var(--gold-ink); font-weight: 600; }
 .why h2 { font-size: 13px; font-weight: 700; letter-spacing: .26em; color: var(--gold-ink); text-align: center; margin-top: 26px; }
@@ -64,10 +66,10 @@ footer { margin-top: 26px; text-align: center; border-top: 1.5px solid var(--nav
 <h2>BEFORE CLASS</h2>
 <ol start="1">
 <li><i>1</i><div><b>Greet them first</b><span>Look for new people at the front. Eye contact and a firm handshake.</span></div></li>
-<li><i>2</i><div><b>Ask about their background</b><span>Sports? Fitness? If it’s all new to them, plan extra time and patience, starting in the warm-up.</span></div></li>
+<li><i>2</i><div><b>Ask about their background</b><span>Sports? Fitness?</span></div></li>
 <li><i>3</i><div><b>Ask about limitations</b><span>Injuries, past injuries, anything they can’t do.</span></div></li>
-<li><i>4</i><div><b>Give a quick tour</b><span>Cubbies, bathrooms, water fountain, and the offices if they ever need to get work done.</span></div></li>
-<li><i>5</i><div><b>Introduce them to the class</b><span>At the whiteboard, during Part A, or with a partner.</span></div></li>
+<li><i>4</i><div><b>Give a quick tour</b><span>Cubbies, bathrooms, water fountain, kitchen, small offices.</span></div></li>
+<li><i>5</i><div><b>Introduce them to the class</b><span>Quick at the whiteboard: <q>Everyone say hi to ___</q></span></div></li>
 </ol>
 </section>
 <section class="phase">
@@ -75,17 +77,15 @@ footer { margin-top: 26px; text-align: center; border-top: 1.5px solid var(--nav
 <ol start="6">
 <li><i>6</i><div><b>Check in on their workout</b><span>Keep checking in as you go through class.</span></div></li>
 <li><i>7</i><div><b>Have a human conversation</b><span>Where they’re from, family, life outside the gym.</span></div></li>
-<li><i>8</i><div><b>Say you want them back</b><span>Read the person and keep it light. <q>Sounds like we’re going to see you back!</q></span></div></li>
 </ol>
 </section>
 <section class="phase">
 <h2>AFTER CLASS</h2>
-<ol start="9">
-<li><i>9</i><div><b>Talk to them right away</b><span>Don’t wait. <q>What did you think? Any questions?</q></span></div></li>
-<li><i>10</i><div><b>Tell them we want them here</b><span><q>We’d love to have you as a member of Koda.</q></span></div></li>
-<li><i>11</i><div><b>Give them the rate postcard</b><span>It’s at the front desk. No contracts or commitments, billed monthly, freeze or cancel any time.</span></div></li>
-<li><i>12</i><div><b>Ask them to sign up</b><span>Don’t just hand them the postcard. <q>Would you like to get signed up?</q></span></div></li>
-<li><i>13</i><div><b>Sign them up on the spot</b><span>Grab Catherine, Kevin, Riley or Hannah and introduce them.</span></div></li>
+<ol start="8">
+<li><i>8</i><div><b>Talk to them right away</b><span>Don’t wait. <q>What did you think of class? Any questions?</q></span></div></li>
+<li><i>9</i><div><b>Tell them we want them here</b><span><q>We’d love to have you as a member of Koda.</q></span></div></li>
+<li><i>10</i><div><b>Ask them to sign up</b><span>Don’t just hand them the postcard. <q>Would you like to get signed up?</q></span><span>If they say yes, feel free to get Catherine, Hannah, Kevin or Riley to sign them up.</span></div></li>
+<li><i>11</i><div><b>Give them the rate postcard</b><span>If they aren’t sure, answer any concerns/questions and give them the rate postcard.</span></div></li>
 </ol>
 </section>
 <section class="notes">
@@ -94,9 +94,9 @@ footer { margin-top: 26px; text-align: center; border-top: 1.5px solid var(--nav
 </section>
 <section class="why">
 <h2>WHY IT MATTERS</h2>
-<div><h3>5 of 10 are a maybe</h3><p>2 or 3 will love it no matter what. 2 or 3 won’t. The other 5 are up to us.</p></div>
 <div><h3>Right after class is the moment</h3><p>Tomorrow they’ll be sore. In 2 or 3 days they’re way less likely to sign up.</p></div>
 <div><h3>It’s a consultation, not a sales pitch</h3><p>One great first class can change a life. If you believe in Koda, it’s not pushy to ask.</p></div>
+<div><h3>5 of 10 are a maybe</h3><p>2 or 3 will love it no matter what. 2 or 3 won’t. The other 5 are up to us.</p></div>
 </section>
 <footer>
 <a class="pdf" href="Trial-Member-Best-Practices.pdf">Print the one-page PDF</a>
